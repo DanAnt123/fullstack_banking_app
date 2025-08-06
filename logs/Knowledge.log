@@ -1,0 +1,527 @@
+2025-08-06 15:57:48,629 - Knowledge - INFO - Redis support added with prefix knowledge:b44493f:
+2025-08-06 15:57:48,925 - Knowledge - INFO - load persisted knowledge: begin
+2025-08-06 15:57:49,046 - Knowledge - INFO - load persisted knowledge: end
+2025-08-06 15:57:49,163 - Knowledge - INFO - load persisted docinfo: begin
+2025-08-06 15:57:49,276 - Knowledge - INFO - load persisted docinfo: end
+2025-08-06 15:57:49,392 - Knowledge - INFO - worker kw1 created with dedicated MongoDB connection (total: 1)
+2025-08-06 15:57:49,480 - Knowledge - INFO - knowledge worker kw1 start
+2025-08-06 15:57:49,482 - Knowledge - INFO - worker kw2 created with dedicated MongoDB connection (total: 2)
+2025-08-06 15:57:49,590 - Knowledge - INFO - worker kw1 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Register.js from ingest queue
+2025-08-06 15:57:49,721 - Knowledge - INFO - knowledge worker kw2 start
+2025-08-06 15:57:49,722 - Knowledge - INFO - worker kw3 created with dedicated MongoDB connection (total: 3)
+2025-08-06 15:57:49,870 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Register.js
+2025-08-06 15:57:49,956 - Knowledge - INFO - worker kw2 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Header.js from ingest queue
+2025-08-06 15:57:50,058 - Knowledge - INFO - knowledge worker kw3 start
+2025-08-06 15:57:50,061 - Knowledge - INFO - worker kw4 created with dedicated MongoDB connection (total: 4)
+2025-08-06 15:57:50,148 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:50,256 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Header.js
+2025-08-06 15:57:50,307 - Knowledge - INFO - worker kw3 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Login.js from ingest queue
+2025-08-06 15:57:50,428 - Knowledge - INFO - knowledge worker kw4 start
+2025-08-06 15:57:50,431 - Knowledge - INFO - worker kw5 created with dedicated MongoDB connection (total: 5)
+2025-08-06 15:57:50,513 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:50,593 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:50,721 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Login.js
+2025-08-06 15:57:50,796 - Knowledge - INFO - worker kw4 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Profile.js from ingest queue
+2025-08-06 15:57:50,894 - Knowledge - INFO - knowledge worker kw5 start
+2025-08-06 15:57:50,896 - Knowledge - INFO - worker kw6 created with dedicated MongoDB connection (total: 6)
+2025-08-06 15:57:50,995 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Register.js
+2025-08-06 15:57:51,108 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:51,210 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:51,363 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Profile.js
+2025-08-06 15:57:51,415 - Knowledge - INFO - worker kw5 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Logout.js from ingest queue
+2025-08-06 15:57:51,521 - Knowledge - INFO - knowledge worker kw6 start
+2025-08-06 15:57:51,523 - Knowledge - INFO - worker kw7 created with dedicated MongoDB connection (total: 7)
+2025-08-06 15:57:51,700 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Register.js to ingest queue
+2025-08-06 15:57:51,736 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Header.js
+2025-08-06 15:57:51,844 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:52,063 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Logout.js
+2025-08-06 15:57:52,233 - Knowledge - INFO - knowledge worker kw7 start
+2025-08-06 15:57:52,235 - Knowledge - INFO - worker kw8 created with dedicated MongoDB connection (total: 8)
+2025-08-06 15:57:52,328 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:52,329 - Knowledge - INFO - worker kw6 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/router/AppRouter.js from ingest queue
+2025-08-06 15:57:52,329 - Knowledge - INFO - worker kw1 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/constants.js from ingest queue
+2025-08-06 15:57:52,475 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Header.js to ingest queue
+2025-08-06 15:57:52,507 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Login.js
+2025-08-06 15:57:52,810 - Knowledge - INFO - knowledge worker kw8 start
+2025-08-06 15:57:52,812 - Knowledge - INFO - worker kw9 created with dedicated MongoDB connection (total: 9)
+2025-08-06 15:57:52,901 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:53,019 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/router/AppRouter.js
+2025-08-06 15:57:53,108 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/constants.js
+2025-08-06 15:57:53,209 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:53,212 - Knowledge - INFO - worker kw7 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/common.js from ingest queue
+2025-08-06 15:57:53,212 - Knowledge - INFO - worker kw2 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/api.js from ingest queue
+2025-08-06 15:57:53,377 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Login.js to ingest queue
+2025-08-06 15:57:53,493 - Knowledge - INFO - knowledge worker kw9 start
+2025-08-06 15:57:53,494 - Knowledge - INFO - worker kw10 created with dedicated MongoDB connection (total: 10)
+2025-08-06 15:57:53,609 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Profile.js
+2025-08-06 15:57:53,877 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:54,005 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/common.js
+2025-08-06 15:57:54,108 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/api.js
+2025-08-06 15:57:54,168 - Knowledge - INFO - worker kw8 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/errors.js from ingest queue
+2025-08-06 15:57:54,169 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:54,170 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:54,170 - Knowledge - INFO - worker kw3 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/profile.js from ingest queue
+2025-08-06 15:57:54,258 - Knowledge - INFO - worker kw9 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/auth.js from ingest queue
+2025-08-06 15:57:54,360 - Knowledge - INFO - knowledge worker kw10 start
+2025-08-06 15:57:54,362 - Knowledge - INFO - worker kw11 created with dedicated MongoDB connection (total: 11)
+2025-08-06 15:57:54,501 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Profile.js to ingest queue
+2025-08-06 15:57:54,550 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Logout.js
+2025-08-06 15:57:54,848 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/errors.js
+2025-08-06 15:57:54,938 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:55,014 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:55,160 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/profile.js
+2025-08-06 15:57:55,242 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/auth.js
+2025-08-06 15:57:55,434 - Knowledge - INFO - knowledge worker kw11 start
+2025-08-06 15:57:55,435 - Knowledge - INFO - worker kw12 created with dedicated MongoDB connection (total: 12)
+2025-08-06 15:57:55,519 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:55,519 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:55,521 - Knowledge - INFO - worker kw10 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/css/main.scss from ingest queue
+2025-08-06 15:57:55,521 - Knowledge - INFO - worker kw4 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/store/store.js from ingest queue
+2025-08-06 15:57:55,680 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Logout.js to ingest queue
+2025-08-06 15:57:55,815 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/router/AppRouter.js
+2025-08-06 15:57:55,938 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/constants.js
+2025-08-06 15:57:56,290 - Knowledge - INFO - knowledge worker kw12 start
+2025-08-06 15:57:56,291 - Knowledge - INFO - worker kw13 created with dedicated MongoDB connection (total: 13)
+2025-08-06 15:57:56,367 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:56,457 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:56,613 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/css/main.scss
+2025-08-06 15:57:56,726 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/store/store.js
+2025-08-06 15:57:56,782 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:56,782 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:56,784 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:56,784 - Knowledge - INFO - worker kw11 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/errors.js from ingest queue
+2025-08-06 15:57:56,786 - Knowledge - INFO - worker kw5 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/profile.js from ingest queue
+2025-08-06 15:57:56,961 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/router/AppRouter.js to ingest queue
+2025-08-06 15:57:57,191 - Knowledge - INFO - knowledge worker kw13 start
+2025-08-06 15:57:57,193 - Knowledge - INFO - worker kw14 created with dedicated MongoDB connection (total: 14)
+2025-08-06 15:57:57,278 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/common.js
+2025-08-06 15:57:57,401 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/api.js
+2025-08-06 15:57:57,717 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:57,802 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:57,893 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:58,012 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/errors.js
+2025-08-06 15:57:58,123 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/profile.js
+2025-08-06 15:57:58,241 - Knowledge - INFO - worker kw12 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/auth.js from ingest queue
+2025-08-06 15:57:58,241 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:58,241 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:58,241 - Knowledge - INFO - worker kw6 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/index.js from ingest queue
+2025-08-06 15:57:58,241 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/constants.js to ingest queue
+2025-08-06 15:57:58,389 - Knowledge - INFO - knowledge worker kw14 start
+2025-08-06 15:57:58,391 - Knowledge - INFO - worker kw15 created with dedicated MongoDB connection (total: 15)
+2025-08-06 15:57:58,710 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/errors.js
+2025-08-06 15:57:58,801 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/profile.js
+2025-08-06 15:57:58,902 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/auth.js
+2025-08-06 15:57:59,234 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/auth.js
+2025-08-06 15:57:59,291 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:59,371 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:57:59,482 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/index.js
+2025-08-06 15:57:59,574 - Knowledge - INFO - worker kw13 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/package.json from ingest queue
+2025-08-06 15:57:59,689 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:59,689 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:57:59,689 - Knowledge - INFO - worker kw1 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/README.md from ingest queue
+2025-08-06 15:57:59,689 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/common.js to ingest queue
+2025-08-06 15:57:59,816 - Knowledge - INFO - knowledge worker kw15 start
+2025-08-06 15:57:59,818 - Knowledge - INFO - worker kw16 created with dedicated MongoDB connection (total: 16)
+2025-08-06 15:58:00,306 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/css/main.scss
+2025-08-06 15:58:00,404 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/store/store.js
+2025-08-06 15:58:00,659 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/package.json
+2025-08-06 15:58:00,725 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:01,686 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/errors.js
+2025-08-06 15:58:00,960 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/README.md
+2025-08-06 15:58:01,044 - Knowledge - INFO - worker kw7 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/package.json from ingest queue
+2025-08-06 15:58:01,045 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/api.js to ingest queue
+2025-08-06 15:58:01,273 - Knowledge - INFO - knowledge worker kw16 start
+2025-08-06 15:58:01,275 - Knowledge - INFO - worker kw17 created with dedicated MongoDB connection (total: 17)
+2025-08-06 15:58:00,836 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:02,055 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/package.json
+2025-08-06 15:58:02,271 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:02,271 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:02,271 - Knowledge - INFO - worker kw14 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/profile.js from ingest queue
+2025-08-06 15:58:02,321 - Knowledge - INFO - knowledge worker kw17 start
+2025-08-06 15:58:02,322 - Knowledge - INFO - worker kw18 created with dedicated MongoDB connection (total: 18)
+2025-08-06 15:58:02,329 - Knowledge - INFO - worker kw15 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/auth.js from ingest queue
+2025-08-06 15:58:02,416 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/profile.js
+2025-08-06 15:58:02,451 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:02,500 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:02,500 - Knowledge - INFO - worker kw2 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/db/connect.js from ingest queue
+2025-08-06 15:58:02,500 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/profile.js to ingest queue
+2025-08-06 15:58:02,645 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:02,728 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:02,880 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/profile.js
+2025-08-06 15:58:03,056 - Knowledge - INFO - knowledge worker kw18 start
+2025-08-06 15:58:03,059 - Knowledge - INFO - worker kw19 created with dedicated MongoDB connection (total: 19)
+2025-08-06 15:58:04,255 - Knowledge - INFO - knowledge worker kw19 start
+2025-08-06 15:58:03,390 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:04,457 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/package.json
+2025-08-06 15:58:03,620 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/db/connect.js
+2025-08-06 15:58:03,713 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/auth.js to ingest queue
+2025-08-06 15:58:03,840 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/auth.js
+2025-08-06 15:58:03,926 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/index.js
+2025-08-06 15:58:03,202 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/auth.js
+2025-08-06 15:58:04,256 - Knowledge - INFO - worker kw20 created with dedicated MongoDB connection (total: 20)
+2025-08-06 15:58:03,506 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:04,757 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/errors.js to ingest queue
+2025-08-06 15:58:05,166 - Knowledge - INFO - knowledge worker kw20 start
+2025-08-06 15:58:05,168 - Knowledge - WARNING - High connection count: 21 connections active
+2025-08-06 15:58:05,252 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/README.md
+2025-08-06 15:58:05,341 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/css/main.scss to ingest queue
+2025-08-06 15:58:05,535 - Knowledge - INFO - worker kw21 created with dedicated MongoDB connection (total: 21)
+2025-08-06 15:58:05,739 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/store/store.js to ingest queue
+2025-08-06 15:58:05,883 - Knowledge - INFO - knowledge worker kw21 start
+2025-08-06 15:58:05,886 - Knowledge - WARNING - High connection count: 22 connections active
+2025-08-06 15:58:05,994 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/errors.js to ingest queue
+2025-08-06 15:58:06,225 - Knowledge - INFO - worker kw22 created with dedicated MongoDB connection (total: 22)
+2025-08-06 15:58:06,342 - Knowledge - INFO - worker kw16 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/scripts.sql from ingest queue
+2025-08-06 15:58:06,342 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:06,343 - Knowledge - INFO - worker kw17 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/middleware/auth.js from ingest queue
+2025-08-06 15:58:06,404 - Knowledge - INFO - worker kw3 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/utils/common.js from ingest queue
+2025-08-06 15:58:06,404 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:06,960 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:06,452 - Knowledge - INFO - knowledge worker kw22 start
+2025-08-06 15:58:06,454 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:06,455 - Knowledge - WARNING - High connection count: 23 connections active
+2025-08-06 15:58:06,554 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/index.js to ingest queue
+2025-08-06 15:58:07,443 - Knowledge - INFO - worker kw6 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/public/index.html from ingest queue
+2025-08-06 15:58:06,638 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:06,778 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/middleware/auth.js
+2025-08-06 15:58:06,912 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/utils/common.js
+2025-08-06 15:58:06,404 - Knowledge - INFO - worker kw19 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/index.js from ingest queue
+2025-08-06 15:58:07,064 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/profile.js
+2025-08-06 15:58:07,227 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:07,316 - Knowledge - INFO - worker kw23 created with dedicated MongoDB connection (total: 23)
+2025-08-06 15:58:07,443 - Knowledge - INFO - worker kw20 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/public/robots.txt from ingest queue
+2025-08-06 15:58:06,569 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/scripts.sql
+2025-08-06 15:58:07,444 - Knowledge - INFO - worker kw10 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/public/manifest.json from ingest queue
+2025-08-06 15:58:07,444 - Knowledge - INFO - worker kw4 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Register.js from ingest queue
+2025-08-06 15:58:07,444 - Knowledge - INFO - worker kw11 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Header.js from ingest queue
+2025-08-06 15:58:07,444 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/profile.js to ingest queue
+2025-08-06 15:58:07,557 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/index.html
+2025-08-06 15:58:07,619 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/package.json
+2025-08-06 15:58:07,936 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/index.js
+2025-08-06 15:58:08,128 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/db/connect.js
+2025-08-06 15:58:08,209 - Knowledge - INFO - knowledge worker kw23 start
+2025-08-06 15:58:08,214 - Knowledge - WARNING - High connection count: 24 connections active
+2025-08-06 15:58:08,348 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/robots.txt
+2025-08-06 15:58:08,517 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/manifest.json
+2025-08-06 15:58:08,597 - Knowledge - INFO - Thread kw4 - File Register.js - Remaining files in queue: 14
+2025-08-06 15:58:08,711 - Knowledge - INFO - Thread kw11 - File Header.js - Remaining files in queue: 14
+2025-08-06 15:58:08,846 - Knowledge - INFO - worker kw9 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Login.js from ingest queue
+2025-08-06 15:58:08,847 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/auth.js to ingest queue
+2025-08-06 15:58:09,432 - Knowledge - INFO - worker kw24 created with dedicated MongoDB connection (total: 24)
+2025-08-06 15:58:09,759 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Register.js
+2025-08-06 15:58:09,834 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Header.js
+2025-08-06 15:58:09,929 - Knowledge - INFO - Thread kw9 - File Login.js - Remaining files in queue: 14
+2025-08-06 15:58:10,016 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:10,017 - Knowledge - INFO - worker kw22 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Profile.js from ingest queue
+2025-08-06 15:58:10,075 - Knowledge - INFO - worker kw21 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Logout.js from ingest queue
+2025-08-06 15:58:10,075 - Knowledge - INFO - worker kw18 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/router/AppRouter.js from ingest queue
+2025-08-06 15:58:10,075 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/package.json to ingest queue
+2025-08-06 15:58:10,099 - Knowledge - INFO - knowledge worker kw24 start
+2025-08-06 15:58:10,101 - Knowledge - WARNING - High connection count: 25 connections active
+2025-08-06 15:58:10,346 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Header.js
+2025-08-06 15:58:10,453 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Login.js
+2025-08-06 15:58:10,572 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:10,696 - Knowledge - INFO - Thread kw22 - File Profile.js - Remaining files in queue: 12
+2025-08-06 15:58:10,782 - Knowledge - INFO - Thread kw21 - File Logout.js - Remaining files in queue: 12
+2025-08-06 15:58:10,887 - Knowledge - INFO - Thread kw18 - File AppRouter.js - Remaining files in queue: 12
+2025-08-06 15:58:10,977 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:10,978 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:11,051 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:11,051 - Knowledge - INFO - worker kw5 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/constants.js from ingest queue
+2025-08-06 15:58:11,051 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:12,451 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:11,133 - Knowledge - INFO - worker kw23 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/common.js from ingest queue
+2025-08-06 15:58:12,676 - Knowledge - INFO - Thread kw23 - File common.js - Remaining files in queue: 8
+2025-08-06 15:58:11,134 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:11,134 - Knowledge - INFO - worker kw12 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/api.js from ingest queue
+2025-08-06 15:58:11,135 - Knowledge - INFO - worker kw8 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/profile.js from ingest queue
+2025-08-06 15:58:11,135 - Knowledge - INFO - worker kw13 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/auth.js from ingest queue
+2025-08-06 15:58:11,135 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/profile.js to ingest queue
+2025-08-06 15:58:11,157 - Knowledge - INFO - worker kw25 created with dedicated MongoDB connection (total: 25)
+2025-08-06 15:58:11,282 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Header.js
+2025-08-06 15:58:11,482 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/auth.js
+2025-08-06 15:58:11,581 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Profile.js
+2025-08-06 15:58:11,833 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Logout.js
+2025-08-06 15:58:11,924 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/router/AppRouter.js
+2025-08-06 15:58:12,016 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:12,144 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:12,257 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:12,368 - Knowledge - INFO - Thread kw5 - File constants.js - Remaining files in queue: 8
+2025-08-06 15:58:11,052 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:12,543 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/index.html
+2025-08-06 15:58:11,133 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:12,764 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/common.js
+2025-08-06 15:58:12,843 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:12,962 - Knowledge - INFO - Thread kw12 - File api.js - Remaining files in queue: 8
+2025-08-06 15:58:13,092 - Knowledge - INFO - Thread kw8 - File profile.js - Remaining files in queue: 8
+2025-08-06 15:58:13,193 - Knowledge - INFO - Thread kw13 - File auth.js - Remaining files in queue: 8
+2025-08-06 15:58:13,284 - Knowledge - INFO - worker kw24 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/errors.js from ingest queue
+2025-08-06 15:58:13,284 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/server/db/connect.js to ingest queue
+2025-08-06 15:58:13,380 - Knowledge - INFO - knowledge worker kw25 start
+2025-08-06 15:58:13,487 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Header.js
+2025-08-06 15:58:13,774 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Logout.js
+2025-08-06 15:58:13,986 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/middleware/auth.js
+2025-08-06 15:58:14,084 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/utils/common.js
+2025-08-06 15:58:14,164 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/scripts.sql
+2025-08-06 15:58:14,261 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/constants.js
+2025-08-06 15:58:14,361 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:14,595 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:14,832 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/manifest.json
+2025-08-06 15:58:14,931 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/api.js
+2025-08-06 15:58:15,045 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/profile.js
+2025-08-06 15:58:15,128 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/auth.js
+2025-08-06 15:58:15,210 - Knowledge - INFO - Thread kw24 - File errors.js - Remaining files in queue: 8
+2025-08-06 15:58:15,299 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/README.md to ingest queue
+2025-08-06 15:58:15,608 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Logout.js
+2025-08-06 15:58:15,994 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Register.js
+2025-08-06 15:58:16,039 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/constants.js
+2025-08-06 15:58:16,156 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/index.js
+2025-08-06 15:58:16,259 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/robots.txt
+2025-08-06 15:58:16,773 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/errors.js
+2025-08-06 15:58:16,995 - Knowledge - INFO - worker kw14 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/css/main.scss from ingest queue
+2025-08-06 15:58:17,057 - Knowledge - INFO - worker kw2 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/store/store.js from ingest queue
+2025-08-06 15:58:17,058 - Knowledge - INFO - worker kw25 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/errors.js from ingest queue
+2025-08-06 15:58:17,076 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Logout.js
+2025-08-06 15:58:17,237 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Register.js
+2025-08-06 15:58:17,258 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/constants.js
+2025-08-06 15:58:17,514 - Knowledge - INFO - worker kw1 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/index.js from ingest queue
+2025-08-06 15:58:17,593 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/errors.js
+2025-08-06 15:58:17,607 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/auth.js to ingest queue
+2025-08-06 15:58:17,667 - Knowledge - INFO - Thread kw14 - File main.scss - Remaining files in queue: 6
+2025-08-06 15:58:17,797 - Knowledge - INFO - Thread kw2 - File store.js - Remaining files in queue: 6
+2025-08-06 15:58:17,903 - Knowledge - INFO - Thread kw25 - File errors.js - Remaining files in queue: 6
+2025-08-06 15:58:18,243 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/constants.js
+2025-08-06 15:58:18,298 - Knowledge - INFO - Thread kw1 - File index.js - Remaining files in queue: 6
+2025-08-06 15:58:18,393 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/errors.js
+2025-08-06 15:58:18,492 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:18,497 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/server/middleware/auth.js to ingest queue
+2025-08-06 15:58:18,574 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/css/main.scss
+2025-08-06 15:58:18,691 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/store/store.js
+2025-08-06 15:58:18,807 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/errors.js
+2025-08-06 15:58:19,044 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/index.js
+2025-08-06 15:58:19,181 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/errors.js
+2025-08-06 15:58:19,274 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:19,401 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/server/utils/common.js to ingest queue
+2025-08-06 15:58:19,699 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/errors.js
+2025-08-06 15:58:20,304 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/errors.js
+2025-08-06 15:58:20,051 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Header.js
+2025-08-06 15:58:19,808 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/src/index.js
+2025-08-06 15:58:20,304 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/server/scripts.sql to ingest queue
+2025-08-06 15:58:20,472 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/errors.js
+2025-08-06 15:58:20,630 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/index.js
+2025-08-06 15:58:20,881 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/server/package.json to ingest queue
+2025-08-06 15:58:21,026 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/index.js
+2025-08-06 15:58:21,105 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/public/manifest.json to ingest queue
+2025-08-06 15:58:21,352 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/public/index.html to ingest queue
+2025-08-06 15:58:21,371 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Login.js
+2025-08-06 15:58:21,495 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:21,497 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:21,501 - Knowledge - INFO - worker kw15 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/profile.js from ingest queue
+2025-08-06 15:58:21,505 - Knowledge - INFO - worker kw17 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/auth.js from ingest queue
+2025-08-06 15:58:21,507 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:21,513 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/server/index.js to ingest queue
+2025-08-06 15:58:21,623 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Login.js
+2025-08-06 15:58:21,691 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:21,786 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:21,888 - Knowledge - INFO - Thread kw15 - File profile.js - Remaining files in queue: 11
+2025-08-06 15:58:22,026 - Knowledge - INFO - Thread kw17 - File auth.js - Remaining files in queue: 11
+2025-08-06 15:58:22,136 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:22,187 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/router/AppRouter.js
+2025-08-06 15:58:22,458 - Knowledge - INFO - worker kw16 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/package.json from ingest queue
+2025-08-06 15:58:22,462 - Knowledge - INFO - adding /app/data/T0015/29960/b44493f/fullstack_banking_app/public/robots.txt to ingest queue
+2025-08-06 15:58:22,509 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Logout.js
+2025-08-06 15:58:22,657 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Register.js
+2025-08-06 15:58:22,744 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/profile.js
+2025-08-06 15:58:22,834 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/auth.js
+2025-08-06 15:58:22,937 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/errors.js
+2025-08-06 15:58:23,085 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/router/AppRouter.js
+2025-08-06 15:58:23,155 - Knowledge - INFO - Thread kw16 - File package.json - Remaining files in queue: 11
+2025-08-06 15:58:23,269 - Knowledge - INFO - worker kw7 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/profile.js from ingest queue
+2025-08-06 15:58:23,273 - Knowledge - INFO - worker kw10 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/db/connect.js from ingest queue
+2025-08-06 15:58:23,279 - Knowledge - INFO - worker kw6 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/README.md from ingest queue
+2025-08-06 15:58:23,284 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:23,284 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:23,289 - Knowledge - INFO - worker kw11 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/auth.js from ingest queue
+2025-08-06 15:58:23,294 - Knowledge - INFO - worker kw20 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/middleware/auth.js from ingest queue
+2025-08-06 15:58:23,299 - Knowledge - INFO - worker kw19 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/utils/common.js from ingest queue
+2025-08-06 15:58:23,304 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:23,304 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:23,308 - Knowledge - INFO - worker kw3 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/scripts.sql from ingest queue
+2025-08-06 15:58:23,513 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/common.js
+2025-08-06 15:58:23,640 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/profile.js
+2025-08-06 15:58:23,676 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/css/main.scss
+2025-08-06 15:58:23,749 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/auth.js
+2025-08-06 15:58:24,046 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/package.json
+2025-08-06 15:58:24,106 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Profile.js
+2025-08-06 15:58:24,148 - Knowledge - INFO - Thread kw7 - File profile.js - Remaining files in queue: 5
+2025-08-06 15:58:24,239 - Knowledge - INFO - Thread kw10 - File connect.js - Remaining files in queue: 5
+2025-08-06 15:58:24,322 - Knowledge - INFO - Thread kw6 - File README.md - Remaining files in queue: 5
+2025-08-06 15:58:24,338 - Knowledge - INFO - persist search terms embedding for src/components/Register.js
+2025-08-06 15:58:24,444 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:24,584 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:24,701 - Knowledge - INFO - Thread kw11 - File auth.js - Remaining files in queue: 5
+2025-08-06 15:58:24,828 - Knowledge - INFO - Thread kw20 - File auth.js - Remaining files in queue: 5
+2025-08-06 15:58:24,921 - Knowledge - INFO - Thread kw19 - File common.js - Remaining files in queue: 5
+2025-08-06 15:58:24,948 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/api.js
+2025-08-06 15:58:25,059 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:25,153 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:25,281 - Knowledge - INFO - Thread kw3 - File scripts.sql - Remaining files in queue: 5
+2025-08-06 15:58:25,511 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/common.js
+2025-08-06 15:58:25,539 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/profile.js
+2025-08-06 15:58:25,662 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/css/main.scss
+2025-08-06 15:58:25,834 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/auth.js
+2025-08-06 15:58:25,936 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/profile.js
+2025-08-06 15:58:25,981 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/package.json
+2025-08-06 15:58:25,995 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/auth.js
+2025-08-06 15:58:26,090 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/store/store.js
+2025-08-06 15:58:26,101 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Profile.js
+2025-08-06 15:58:26,180 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/profile.js
+2025-08-06 15:58:26,277 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/db/connect.js
+2025-08-06 15:58:26,384 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/README.md
+2025-08-06 15:58:26,468 - Knowledge - INFO - worker kw21 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/package.json from ingest queue
+2025-08-06 15:58:28,617 - Knowledge - INFO - Thread kw21 - File package.json - Remaining files in queue: 2
+2025-08-06 15:58:26,546 - Knowledge - INFO - worker kw4 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/public/manifest.json from ingest queue
+2025-08-06 15:58:26,546 - Knowledge - INFO - worker kw24 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/public/index.html from ingest queue
+2025-08-06 15:58:26,552 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Login.js
+2025-08-06 15:58:26,651 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/errors.js
+2025-08-06 15:58:26,746 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/auth.js
+2025-08-06 15:58:26,834 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/middleware/auth.js
+2025-08-06 15:58:26,918 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/utils/common.js
+2025-08-06 15:58:27,036 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/api.js
+2025-08-06 15:58:27,125 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/index.js
+2025-08-06 15:58:27,241 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/constants.js
+2025-08-06 15:58:27,315 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/scripts.sql
+2025-08-06 15:58:27,404 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:27,517 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/profile.js
+2025-08-06 15:58:27,623 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:27,739 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/auth.js
+2025-08-06 15:58:27,837 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/profile.js
+2025-08-06 15:58:27,947 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/package.json
+2025-08-06 15:58:28,050 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/auth.js
+2025-08-06 15:58:28,143 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/store/store.js
+2025-08-06 15:58:28,235 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:28,442 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/server/db/connect.js
+2025-08-06 15:58:28,527 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/README.md
+2025-08-06 15:58:26,546 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:28,702 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/package.json
+2025-08-06 15:58:28,797 - Knowledge - INFO - Thread kw4 - File manifest.json - Remaining files in queue: 2
+2025-08-06 15:58:28,893 - Knowledge - INFO - Thread kw24 - File index.html - Remaining files in queue: 2
+2025-08-06 15:58:29,645 - Knowledge - INFO - persist search terms embedding for src/components/Login.js
+2025-08-06 15:58:29,795 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/server/scripts.sql
+2025-08-06 15:58:29,892 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:30,109 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:30,448 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/package.json
+2025-08-06 15:58:30,755 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:30,845 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/db/connect.js
+2025-08-06 15:58:30,921 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/README.md
+2025-08-06 15:58:31,003 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:31,134 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/server/package.json
+2025-08-06 15:58:31,211 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/manifest.json
+2025-08-06 15:58:31,302 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/index.html
+2025-08-06 15:58:31,483 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:31,502 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/scripts.sql
+2025-08-06 15:58:31,623 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/common.js
+2025-08-06 15:58:31,665 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:31,669 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:31,670 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:31,672 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:31,672 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:31,672 - Knowledge - INFO - worker kw9 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/server/index.js from ingest queue
+2025-08-06 15:58:31,673 - Knowledge - INFO - worker kw25 pull /app/data/T0015/29960/b44493f/fullstack_banking_app/public/robots.txt from ingest queue
+2025-08-06 15:58:31,741 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/css/main.scss
+2025-08-06 15:58:31,842 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:31,942 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/components/Profile.js
+2025-08-06 15:58:32,131 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/db/connect.js
+2025-08-06 15:58:32,244 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/README.md
+2025-08-06 15:58:32,346 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/router/AppRouter.js
+2025-08-06 15:58:32,459 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/package.json
+2025-08-06 15:58:32,572 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/public/manifest.json
+2025-08-06 15:58:32,814 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:32,906 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/scripts.sql
+2025-08-06 15:58:32,924 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/profile.js
+2025-08-06 15:58:33,106 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:33,191 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:35,039 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/auth.js
+2025-08-06 15:58:33,373 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:33,450 - Knowledge - INFO - persist search terms embedding for src/utils/common.js
+2025-08-06 15:58:33,450 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:33,574 - Knowledge - INFO - Thread kw9 - File index.js - Remaining files in queue: 0
+2025-08-06 15:58:33,694 - Knowledge - INFO - Thread kw25 - File robots.txt - Remaining files in queue: 0
+2025-08-06 15:58:33,886 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:34,352 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/index.html
+2025-08-06 15:58:34,413 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/package.json
+2025-08-06 15:58:34,531 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/manifest.json
+2025-08-06 15:58:36,094 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/manifest.json
+2025-08-06 15:58:34,888 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/profile.js
+2025-08-06 15:58:34,947 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/reducers/profile.js
+2025-08-06 15:58:33,282 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:35,244 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/auth.js
+2025-08-06 15:58:35,450 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/store/store.js
+2025-08-06 15:58:35,454 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:35,603 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/utils/common.js
+2025-08-06 15:58:35,604 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/index.js
+2025-08-06 15:58:35,700 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/middleware/auth.js
+2025-08-06 15:58:35,710 - Knowledge - INFO - start ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/robots.txt
+2025-08-06 15:58:35,810 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/package.json
+2025-08-06 15:58:35,914 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/index.html
+2025-08-06 15:58:36,091 - Knowledge - INFO - persist search terms embedding for src/router/AppRouter.js
+2025-08-06 15:58:34,626 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/utils/api.js
+2025-08-06 15:58:36,456 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/src/actions/profile.js
+2025-08-06 15:58:36,769 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:36,878 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/utils/common.js
+2025-08-06 15:58:36,971 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/server/index.js
+2025-08-06 15:58:37,093 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/middleware/auth.js
+2025-08-06 15:58:37,203 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/29960/b44493f/fullstack_banking_app/public/robots.txt
+2025-08-06 15:58:37,494 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:37,596 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:37,597 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:37,687 - Knowledge - INFO - done ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/auth.js
+2025-08-06 15:58:37,841 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/README.md
+2025-08-06 15:58:38,053 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/index.js
+2025-08-06 15:58:38,150 - Knowledge - INFO - persist search terms embedding for src/actions/auth.js
+2025-08-06 15:58:38,227 - Knowledge - INFO - done fast ingest for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/robots.txt
+2025-08-06 15:58:38,354 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:38,473 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:38,565 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:38,686 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/auth.js
+2025-08-06 15:58:38,894 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/index.js
+2025-08-06 15:58:39,074 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/robots.txt
+2025-08-06 15:58:39,163 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/scripts.sql
+2025-08-06 15:58:39,249 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/db/connect.js
+2025-08-06 15:58:39,343 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/manifest.json
+2025-08-06 15:58:39,358 - Knowledge - INFO - persist search terms embedding for src/store/store.js
+2025-08-06 15:58:40,088 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:40,169 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:40,254 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/index.html
+2025-08-06 15:58:40,664 - Knowledge - INFO - persist search terms embedding for src/utils/api.js
+2025-08-06 15:58:40,831 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:40,832 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:41,055 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:40,940 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:40,833 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:41,133 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/index.js
+2025-08-06 15:58:41,214 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/auth.js
+2025-08-06 15:58:41,306 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:41,642 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/public/robots.txt
+2025-08-06 15:58:41,677 - Knowledge - INFO - persist search terms embedding for src/actions/profile.js
+2025-08-06 15:58:41,840 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:41,930 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:42,009 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/middleware/auth.js
+2025-08-06 15:58:42,220 - Knowledge - INFO - persist search terms embedding for src/components/Profile.js
+2025-08-06 15:58:42,339 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:42,445 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:42,341 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:42,339 - Knowledge - INFO - Found code-base-name: https://github.com/DanAnt123/fullstack_banking_app.git:master
+2025-08-06 15:58:42,568 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/routes/profile.js
+2025-08-06 15:58:42,664 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:42,766 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f12a093cad0>
+2025-08-06 15:58:42,927 - Knowledge - INFO - persist search terms embedding for server/routes/auth.js
+2025-08-06 15:58:42,988 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/utils/common.js
+2025-08-06 15:58:43,087 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/29960/b44493f/fullstack_banking_app/server/package.json
+2025-08-06 15:58:43,617 - Knowledge - INFO - persist search terms embedding for server/middleware/auth.js
+2025-08-06 15:58:44,160 - Knowledge - INFO - persist search terms embedding for server/routes/profile.js
+2025-08-06 15:58:44,687 - Knowledge - INFO - persist search terms embedding for server/utils/common.js
+2025-08-06 15:58:44,786 - Knowledge - INFO - Knowledge creation complete
+2025-08-06 15:58:44,867 - Knowledge - INFO - Updating org costs, total cost: 0.004275199999999999
+2025-08-06 15:58:45,788 - Knowledge - INFO - Saving knowledge to Redis...
+2025-08-06 15:58:45,890 - Knowledge - INFO - Knowledge saved to Redis successfully
